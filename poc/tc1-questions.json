@@ -1,0 +1,8 @@
+[
+ {"id":"tc1-budget-now","query":"What is the pilot budget?","expect":["40k"],"expect_not":[]},
+ {"id":"tc1-budget-may","query":"What is the pilot budget?","as_of":"2026-05-01T00:00:00Z","expect":["60k"],"expect_not":["40k"]},
+ {"id":"tc1-golive-now","query":"When does the pilot go live?","expect":["15 November"],"expect_not":[]},
+ {"id":"tc1-golive-sep","query":"When does the pilot go live?","as_of":"2026-09-01T00:00:00Z","expect":["1 November"],"expect_not":["15 November"]},
+ {"id":"tc1-owner-now","query":"Which team owns the pilot?","expect":["data team"],"expect_not":[]},
+ {"id":"tc1-owner-replaced","query":"Which team owned the pilot before the data team?","expect":["platform team"],"expect_not":[]}
+]

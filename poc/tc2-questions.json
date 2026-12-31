@@ -1,0 +1,8 @@
+[
+ {"id":"tc2-credits-now","query":"How many free credits does past.dev give with a work email?","expect":["40,000"],"expect_not":[]},
+ {"id":"tc2-credits-dec6","query":"How many free credits does past.dev give with a work email?","as_of":"2026-12-07T00:00:00Z","expect":["200,000"],"expect_not":["40,000"]},
+ {"id":"tc2-websummit","query":"Is the Web Summit event site live?","expect":["28 October"],"expect_not":[]},
+ {"id":"tc2-deal","query":"How much is Guidewire paying for hyperexponential?","expect":["1.7 billion"],"expect_not":[]},
+ {"id":"tc2-panto-now","query":"What is the title of the pantomime article?","expect":["every one is unique"],"expect_not":[]},
+ {"id":"tc2-panto-1500","query":"What is the title of the pantomime article?","as_of":"2026-12-16T15:00:00Z","expect":["what a pantomime taught me"],"expect_not":["every one is unique"]}
+]
